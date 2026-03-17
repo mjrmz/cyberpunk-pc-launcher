@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Vertex Cyber Launcher</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Chakra+Petch:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- Animated Neon Particle Field -->
+<canvas id="particle-canvas"></canvas>
+
+<!-- Scrolling neon streaks -->
+<div id="light-streaks"></div>
+
+<!-- LEFT SYSTEM SIDEBAR -->
+<div id="sidebar">
+  <h2 class="side-title">V E R T E X</h2>
+
+  <div class="nav-btn" onclick="filterCategory('all')">All Games</div>
+  <div class="nav-btn" onclick="filterCategory('moba')">MOBA</div>
+  <div class="nav-btn" onclick="filterCategory('fps')">FPS</div>
+  <div class="nav-btn" onclick="filterCategory('emu')">Emulator</div>
+  <div class="nav-btn" onclick="filterCategory('open')">Open World</div>
+
+  <div class="admin-hint">Press <span>CTRL + ALT + V</span></div>
+</div>
+
+<!-- MAIN GAME GRID -->
+<div id="game-wrapper">
+  <h1 class="header">CYBER GAME LAUNCHER</h1>
+  <div id="games" class="games-grid"></div>
+</div>
+
+<!-- Admin Password Overlay -->
+<div id="admin-overlay">
+  <h2>ADMIN ACCESS</h2>
+  <input type="password" id="admin-pw" placeholder="Enter password...">
+  <button onclick="checkAdminPw()">ENTER</button>
+</div>
+
+<!-- Game Launcher Sounds -->
+<audio id="hover-sound" src="assets/hover.wav" preload="auto"></audio>
+<audio id="click-sound" src="assets/click.wav" preload="auto"></audio>
+
+<script src="launcher.js"></script>
+
+</body>
+</html>

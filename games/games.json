@@ -1,0 +1,6 @@
+[
+ {"name":"Dota 2","icon":"assets/dota.png","path":"C:/Games/Dota2/dota2.exe"},
+ {"name":"Valorant","icon":"assets/valorant.png","path":"C:/Games/Valorant/valorant.exe"},
+ {"name":"ML Emulator","icon":"assets/ml.png","path":"C:/Games/ML/ml.exe"},
+ {"name":"GTA V","icon":"assets/gta.png","path":"C:/Games/GTAV/gta.exe"}
+]
